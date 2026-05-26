@@ -2,6 +2,14 @@
 
 > Claude Code 插件：團隊標準化 AI 輔助開發工作流程
 
+## Development approach
+
+This plugin is a reference implementation of the spec-driven AI-assisted coding workflow it documents — written by writing the spec first, generating the implementation with Claude Code, and reviewing/iterating until it shipped.
+
+The point is not "AI wrote it for me." The point is that the engineering work has shifted upstream: specs are the artifact, and the spec quality determines the output quality. This plugin captures that workflow so others can apply it.
+
+Issues and feedback welcome — they go into the next iteration of both the spec and the implementation.
+
 ## 安裝
 
 ### 透過 ericcai0814 marketplace（推薦）
